@@ -2,25 +2,29 @@ package buscaClaveArray;
 
 public class BuscaClaveArray {
 	public static void main(String[] args) {
-		int array[] = new int {1,2,3,4,5,6,7,8};
-		buscaClaveArray(array, 0);
-		//Cambios en busca
+
+		int[] numeros = {15, 42, 8, 23, 4, 16};
+		System.out.println(buscaClaveArray(numeros,23));
+		System.out.println(buscaClaveArray(numeros,99));
+		
+
 	}
 	static int buscaClaveArray (int a [], int clave) {
-		int indiceClave = 0;
-		int indiceBusqueda = 0;
-		
-		while (indiceBusqueda < a.length && a[indiceBusqueda] != clave) {
-			indiceBusqueda++;
+		int resultado = 0;
+		boolean encontrado = false;
+		if (a == null) {
+			resultado = -1;
+		}
+		for (int i = 0; i < a.length && !encontrado; i++) {
+			if (a[i] == clave) {
+				resultado = i;
+				encontrado = true;
 			}
-			if (indiceBusqueda < a.length) {
-				// claveBusqueda se encuentra dentro dentro del array
-				
-			} else {
-				// el indice se saldra de rango o no se encuentra claveBusqueda en el array
-				indiceBusqueda = -1;
-			}
-		return indiceClave;
+		}
+		if (!encontrado) {
+			resultado = -1;
+		}
+		return resultado; 
 	}
 	
 
