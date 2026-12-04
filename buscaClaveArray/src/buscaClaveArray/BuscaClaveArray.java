@@ -6,7 +6,6 @@ public class BuscaClaveArray {
 		int[] numeros = {15, 42, 8, 23, 4, 16};
 		System.out.println(buscaClaveArray(numeros,23));
 		System.out.println(buscaClaveArray(numeros,99));
-		
 
 	}
 	static int buscaClaveArray (int a [], int clave) {
