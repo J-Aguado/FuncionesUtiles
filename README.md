@@ -12,7 +12,8 @@ Conjunto de funciones útiles para programar en Java.
 
 * [Busca Numero en array](buscaClaveArray/src/buscaClaveArray/BuscaClaveArray.java)
 * [Muestra de arrays](muestraArrays/src/muestraArray/MuestraArray.java)
-* [Maximo valor de una array](maxValorArray/src/maxValorArray/MaxValorArray.java)
+* [Maximo valor de un array](maxValorArray/src/maxValorArray/MaxValorArray.java)
+* [Minimo valor de un array](minValorArray/src/minValorArray/MinValorArray.java)
   
 ### Arrays Bidimensionales
 
